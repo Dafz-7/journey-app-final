@@ -15,7 +15,7 @@ export function ProfileScreen() {
         <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-tr from-emerald-600 to-teal-400 text-base font-extrabold text-white">R</div>
         <div>
           <div className="flex items-center gap-2">
-            <h3 className="text-sm font-bold text-slate-900">Rofi (Muhammad Dafi)</h3>
+            <h3 className="text-sm font-bold text-slate-900">Rofi</h3>
             <span className="rounded-full bg-emerald-100 px-2 py-0.5 text-[10px] font-bold text-emerald-800">Journey+</span>
           </div>
           <p className="text-[11px] font-medium text-slate-400">Undergraduate • BINUS International</p>
